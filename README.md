@@ -42,46 +42,46 @@ sudo mv aruarian /usr/local/bin
 
 ### Planned features
 
-- [ ] **Advanced TODO list**
-  - Assign tasks to specific dates and deadlines
-  - Today, Upcoming and Backlog views
-  - Task priorities, categories and subtasks
-  - Recurring tasks
+- [ ] **advanced todo list**
+  - assign tasks to specific dates and deadlines
+  - today, upcoming and backlog views
+  - task priorities, categories and subtasks
+  - recurring tasks
 
-- [ ] **Notes manager**
-  - Browse, search and organize Markdown notes
-  - Create, rename and delete notes
-  - Open selected notes in Neovim
-  - Configurable default editor
+- [ ] **notes manager**
+  - browse, search and organize markdown notes
+  - create, rename and delete notes
+  - open selected notes in neovim
+  - configurable default editor
 
-- [ ] **Daily journal**
-  - Create and browse daily journal entries
-  - Reflect on accomplishments, learnings and goals
+- [ ] **daily journal**
+  - create and browse daily journal entries
+  - reflect on accomplishments, learnings and goals
 
-- [ ] **Work timer improvements**
-  - Associate work sessions with tasks
-  - Keep the timer running across different views
-  - Persist active sessions
+- [ ] **work timer improvements**
+  - associate work sessions with tasks
+  - keep the timer running across different views
+  - persist active sessions
 
-- [ ] **Habit tracker**
-  - Define and track daily habits
-  - GitHub-style contribution heatmap
+- [ ] **habit tracker**
+  - define and track daily habits
+  - github-style contribution heatmap
 
-- [ ] **Home dashboard**
-  - Today's tasks and upcoming deadlines
-  - Active work session
-  - Daily habits overview
+- [ ] **home dashboard**
+  - today's tasks and upcoming deadlines
+  - active work session
+  - daily habits overview
 
 ### Future improvements
 
-- [ ] SQLite persistence
-- [ ] Productivity statistics and work session history
-- [ ] CLI commands
-- [ ] Configurable themes and keybindings
-- [ ] Desktop notifications
-- [ ] Data export and import
-- [ ] Automated testing and release pipelines
-- [ ] Cross-platform support (Linux and macOS)
-- [ ] Remove hardcoded paths and environment-specific dependencies
-- [ ] Document installation steps, prerequisites and configuration
-- [ ] Simplify installation and distribution
+- [ ] sqlite persistence
+- [ ] productivity statistics and work session history
+- [ ] cli commands
+- [ ] configurable themes and keybindings
+- [ ] desktop notifications
+- [ ] data export and import
+- [ ] automated testing and release pipelines
+- [ ] cross-platform support (linux and macos)
+- [ ] remove hardcoded paths and environment-specific dependencies
+- [ ] document installation steps, prerequisites and configuration
+- [ ] simplify installation and distribution
