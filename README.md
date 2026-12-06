@@ -38,3 +38,46 @@ sudo mv aruarian /usr/local/bin
 - todos are stored in `~/.config/aruarian-tui/`
 - notes are automatically launched in `~/notes`, which is created if it doesn't exist
 
+## Roadmap
+
+### Planned features
+
+- [ ] **Advanced TODO list**
+  - Assign tasks to specific dates and deadlines
+  - Today, Upcoming and Backlog views
+  - Task priorities, categories and subtasks
+  - Recurring tasks
+
+- [ ] **Notes manager**
+  - Browse, search and organize Markdown notes
+  - Create, rename and delete notes
+  - Open selected notes in Neovim
+  - Configurable default editor
+
+- [ ] **Daily journal**
+  - Create and browse daily journal entries
+  - Reflect on accomplishments, learnings and goals
+
+- [ ] **Work timer improvements**
+  - Associate work sessions with tasks
+  - Keep the timer running across different views
+  - Persist active sessions
+
+- [ ] **Habit tracker**
+  - Define and track daily habits
+  - GitHub-style contribution heatmap
+
+- [ ] **Home dashboard**
+  - Today's tasks and upcoming deadlines
+  - Active work session
+  - Daily habits overview
+
+### Future improvements
+
+- [ ] SQLite persistence
+- [ ] Productivity statistics and work session history
+- [ ] CLI commands
+- [ ] Configurable themes and keybindings
+- [ ] Desktop notifications
+- [ ] Data export and import
+- [ ] Automated testing and release pipelines
