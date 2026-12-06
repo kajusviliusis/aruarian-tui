@@ -81,3 +81,7 @@ sudo mv aruarian /usr/local/bin
 - [ ] Desktop notifications
 - [ ] Data export and import
 - [ ] Automated testing and release pipelines
+- [ ] Cross-platform support (Linux and macOS)
+- [ ] Remove hardcoded paths and environment-specific dependencies
+- [ ] Document installation steps, prerequisites and configuration
+- [ ] Simplify installation and distribution
